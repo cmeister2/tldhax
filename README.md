@@ -19,7 +19,7 @@ maturin develop
 pytest
 ```
 
-Release tooling requires Node 24.15 or newer. Run `npm ci` followed by `npm test`
+Release tooling requires Node 26.13 or newer. Run `npm ci` followed by `npm test`
 to verify release-note rendering with the configured plugins.
 
 ## Bootstrap Data
